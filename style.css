@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+.container {
+    width: 350px;
+    margin: 100px auto;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #38bdf8;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.rules li {
+    font-size: 14px;
+    color: gray;
+}
+
+.valid {
+    color: #22c55e;
+}
+
+#strengthText {
+    margin: 10px 0;
+    font-weight: bold;
+}
